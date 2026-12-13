@@ -1,0 +1,13 @@
+Python Developer
+
+Required skills:
+- Python
+- SQL
+- Machine Learning
+- Natural Language Processing (NLP)
+- AWS
+
+Preferred skills:
+- Pandas
+- Scikit-learn
+- Data Analysis

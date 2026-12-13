@@ -1,0 +1,13 @@
+
+venv/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+
+data/*.db
+uploads/
+reports/
+
+.streamlit/secrets.toml
