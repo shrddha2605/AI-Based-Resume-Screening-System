@@ -3,3 +3,4 @@ pypdf
 scikit-learn
 pandas
 matplotlib
+sentence-transformers
